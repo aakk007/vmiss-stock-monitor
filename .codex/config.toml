@@ -1,0 +1,9 @@
+model = "codex-auto-review"
+model_provider = "custom"
+model_reasoning_effort = "high"
+
+[model_providers.custom]
+name = "custom"
+wire_api = "responses"
+requires_openai_auth = true
+base_url = "https://fd.hai6.uk"

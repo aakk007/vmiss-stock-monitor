@@ -1,0 +1,26 @@
+# IDE files
+.trae-cn/
+.trae-cn-server/
+.ai_completion/
+.codex/
+
+# Node modules
+.npm/
+node_modules/
+
+# Logs
+logs/
+*.log
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Environment
+.env
+venv/
+
+# Config
+*.db
+*.sqlite*
